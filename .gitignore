@@ -1,0 +1,35 @@
+# Python / Entorno Virtual
+# -------------------------
+# Directorio del entorno virtual (¡el más importante!)
+venv/
+
+# Archivos de caché
+__pycache__/
+*.pyc
+
+# Archivos temporales de Python
+*.log
+*.tmp
+
+# Archivos de Jupyter/IPython (por si haces análisis de datos)
+.ipynb_checkpoints
+
+# Archivos que generan entornos específicos de IDEs
+.vscode/
+.idea/
+
+
+# Docker y Contenedores
+# -------------------------
+# Archivos de volumen generados por Docker Compose que a veces quedan
+# ¡Queremos que Docker maneje el volumen, no Git!
+
+# Archivos de Machine Learning
+# -------------------------
+# Modelos entrenados (archivos grandes que regeneramos)
+*.joblib
+*.pkl
+*.h5
+
+# Archivos de datos que se descargan o se generan (raw data)
+/data/

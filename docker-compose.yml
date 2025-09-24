@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  # Servicio de base de datos MySQL
+  db:
+    image: mysql:8.0
+    container_name: astrox_mysql
+    restart: always
+    environment:
+      # --- ¡CAMBIA ESTAS CONTRASEÑAS! ---
+      MYSQL_ROOT_PASSWORD: n0m3l01734 
+      MYSQL_DATABASE: astrox_data
+      MYSQL_USER: astrox_user
+      MYSQL_PASSWORD: n0m3l01734
+      # -----------------------------------
+    ports:
+      # Mapea el puerto 3306 del contenedor al 3306 de tu máquina
+      - "3307:3306"
+    volumes:
+      # Persistencia de datos
+      - mysql_data:/var/lib/mysql
+
+# Volúmenes para persistir los datos
+volumes:
+  mysql_data:
