@@ -1,6 +1,9 @@
-# Python / Entorno Virtual
-# -------------------------
-# Directorio del entorno virtual (¡el más importante!)
+# AstroX .gitignore
+
+# ==================================
+# 1. PYTHON / ENTORNO VIRTUAL
+# ==================================
+# Directorio del entorno virtual (¡Crucial!)
 venv/
 
 # Archivos de caché
@@ -10,26 +13,37 @@ __pycache__/
 # Archivos temporales de Python
 *.log
 *.tmp
+.DS_Store
 
-# Archivos de Jupyter/IPython (por si haces análisis de datos)
+# Archivos de Jupyter/IPython
 .ipynb_checkpoints
 
-# Archivos que generan entornos específicos de IDEs
+# Archivos de IDEs (VS Code, JetBrains)
 .vscode/
 .idea/
 
+# ==================================
+# 2. REACT / NODE.JS (astrox-frontend)
+# ==================================
+# Directorios de dependencia de Node (¡DEBE IGNORARSE!)
+# Esto evita subir miles de archivos de librerías.
+node_modules/
 
-# Docker y Contenedores
-# -------------------------
-# Archivos de volumen generados por Docker Compose que a veces quedan
-# ¡Queremos que Docker maneje el volumen, no Git!
+# Directorio de salida de compilación de Vite/React
+# (El código optimizado de producción)
+dist/
 
-# Archivos de Machine Learning
-# -------------------------
-# Modelos entrenados (archivos grandes que regeneramos)
+# Archivos de depuración y logs de npm
+npm-debug.log
+yarn-error.log
+
+# ==================================
+# 3. DOCKER / ML / DATOS
+# ==================================
+# Archivos de Machine Learning (Modelos entrenados grandes)
 *.joblib
 *.pkl
 *.h5
 
-# Archivos de datos que se descargan o se generan (raw data)
+# Archivos de datos descargados o generados localmente (datos crudos)
 /data/
